@@ -1,0 +1,11 @@
+{
+  "name": "RichtigSchreiben",
+  "short_name": "Rechtschreiben",
+  "description": "Rechtschreibübungen für die Grundschule",
+  "start_url": "index.html",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#fff5e6",
+  "theme_color": "#c77a66",
+  "icons": []
+}
